@@ -1,0 +1,84 @@
+.search-panel-container {
+  padding: 20px;
+  background-color: #f4fff4;
+  min-height: 100vh;
+}
+
+
+.header-section-row {
+  display: flex;
+  justify-content: flex-end;
+  margin-bottom: 20px;
+}
+
+.share-button {
+  background-color: #4CAF50;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+.share-button:hover {
+  background-color: #45a049;
+}
+
+.search-input-container {
+  position: relative;
+  width: 75%;
+  margin: 0 auto 20px auto;
+}
+
+.search-box {
+  width: 100%;
+  padding: 12px 45px 12px 20px;
+  font-size: 16px;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.search-icon {
+  position: absolute;
+  right: 15px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: #999;
+  font-size: 22px;
+  pointer-events: stroke;
+  
+}
+
+
+.category-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 30px;
+}
+
+.category-button {
+  padding: 8px 18px;
+  font-size: 15px;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+  background-color: white;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.category-button.active {
+  background-color: #4CAF50;
+  color: white;
+  border: none;
+}
+
+.search-recipe-results {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+}

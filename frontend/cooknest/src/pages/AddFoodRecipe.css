@@ -1,0 +1,77 @@
+
+body {
+  background-color: #f0f9f0;
+}
+
+
+
+.form {
+  margin-top: 8px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.form-control {
+  display: flex;
+  flex-direction: column;
+}
+
+label {
+  margin-bottom: 6px;
+  font-weight: bold;
+  font-size: 1rem;
+  color: #2e4d2c;
+}
+
+.input,
+.input-textarea,
+select {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 1rem;
+  background-color: #f9fff9;
+  resize: vertical;
+}
+
+.input-textarea {
+  min-height: 80px;
+}
+
+.categories {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 20px;
+}
+
+.categories label {
+  margin-bottom: 6px;
+  font-weight: bold;
+  font-size: 1rem;
+  color: #2e4d2c;
+}
+
+.categories select {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 1rem;
+  background-color: #f9fff9;
+}
+
+button[type='submit'] {
+  background-color: #69b969;
+  color: white;
+  border: none;
+  padding: 12px;
+  font-size: 1rem;
+  font-weight: bold;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+button[type='submit']:hover {
+  background-color: #4da44d;
+}

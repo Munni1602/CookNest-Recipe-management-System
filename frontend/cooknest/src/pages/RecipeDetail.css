@@ -1,0 +1,46 @@
+.recipe-detail {
+  max-width: 800px;
+  margin: 40px auto;
+  padding: 30px;
+  background-color: #f0f9f4; 
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  font-family: 'Poppins', sans-serif;
+  color: #2e4d3f;
+}
+
+.recipe-detail h2 {
+  font-size: 2rem;
+  text-align: center;
+  margin-bottom: 20px;
+  color: #2e4d3f;
+}
+
+.recipe-detail img {
+  display: block;
+  margin: 0 auto 20px auto;
+  width: 100%;
+  max-width: 300px;
+  height: auto;
+  border-radius: 10px;
+  object-fit: cover;
+}
+
+.recipe-detail p {
+  font-size: 1rem;
+  line-height: 1.6;
+  margin-bottom: 15px;
+}
+
+.recipe-detail strong {
+  color: #49755e;
+}
+.ingredients-list {
+  list-style: none;
+  padding-left: 0;
+}
+
+.ingredients-list li {
+  margin-bottom: 8px;
+  font-size: 16px;
+}

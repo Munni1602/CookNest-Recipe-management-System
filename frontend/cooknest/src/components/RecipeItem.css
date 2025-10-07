@@ -1,0 +1,93 @@
+.card-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
+  padding: 20px;
+}
+
+.card {
+  width: 220px;
+  background-color: #f1f9f3;
+  border-radius: 12px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+  cursor: pointer;
+  transition: transform 0.2s ease;
+}
+
+.card:hover {
+  transform: scale(1.03);
+}
+
+.card img {
+  width: 100%;
+  height: 160px; 
+  object-fit: cover;
+  border-top-left-radius: 12px;
+  border-top-right-radius: 12px;
+}
+
+.card-body {
+  padding: 10px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.title {
+  font-size: 1rem;
+  font-weight: 600;
+  color: #2f5135;
+  margin-bottom: 8px;
+  text-align: left;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.icons {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 5px;
+}
+
+.timer {
+  font-size: 0.85rem;
+  color: #49755e;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.timer svg {
+  font-size: 14px;
+}
+
+
+.action {
+  display: flex;
+  gap: 8px;
+}
+
+.editIcon svg {
+  font-size: 18px;
+  color: #49755e;
+  cursor: pointer;
+}
+
+.editIcon svg:hover {
+  color: #2e4d3f;
+}
+
+.deleteIcon {
+  font-size: 18px;
+  color: #e74c3c;
+  cursor: pointer;
+  margin-top: 6.9px;
+}
+
+.deleteIcon:hover {
+  color: #c0392b;
+}

@@ -1,0 +1,91 @@
+.login-form {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 20px;
+  background-color: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  width: 320px; 
+  gap: 16px;
+}
+
+
+.form-control {
+  border: none;
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  gap: 6px;
+}
+
+
+label {
+  font-weight: bold;
+  color: #2e4d2c;
+}
+
+
+.form-input {
+  padding: 10px;
+  width: 100%; 
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 1rem;
+  background-color: #f9fff9;
+  box-sizing: border-box;
+}
+
+
+.btn-submit {
+  background-color: #69b969;
+  color: white;
+  border: none;
+  padding: 10px;
+  font-size: 1rem;
+  font-weight: bold;
+  border-radius: 10px;
+  cursor: pointer;
+  width: 100%;
+  transition: background-color 0.2s ease;
+}
+
+.btn-submit:hover {
+  background-color: #4da44d;
+}
+
+
+.toggle-text {
+  font-size: 0.9rem;
+  color: #007b5e;
+  cursor: pointer;
+  text-align: center;
+  margin-top: -6px; }
+
+.toggle-text:hover {
+  text-decoration: underline;
+}
+
+
+.error-text {
+  color: red;
+  font-size: 0.8rem;
+  text-align: center;
+}
+
+
+.back-btn {
+  background-color: transparent;
+  border: 1px solid #aaa;
+  padding: 6px 12px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 0.9rem;
+  align-self: center;
+  margin-top: 0;
+}
+
+.back-btn:hover {
+  background-color: #f2f2f2;
+  align-items: flex-start;
+}

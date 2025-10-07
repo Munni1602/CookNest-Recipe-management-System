@@ -1,0 +1,40 @@
+
+.navbar {
+  background-color: #f0f9f4 !important;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+  font-family: 'Poppins', sans-serif;
+}
+
+
+.navbar-brand {
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: #2e4d3f !important; 
+}
+
+
+.navbar-nav .nav-link {
+  color: #2e4d3f !important;
+  font-weight: 500;
+  margin: 0 10px;
+  transition: all 0.3s ease;
+}
+
+.navbar-nav .nav-link:hover {
+  color: #63b97d !important;
+  transform: translateY(-1px);
+}
+
+.navbar-nav .nav-link:last-child {
+  font-weight: 600;
+  color: #e76f51 !important; 
+}
+
+
+.navbar-toggler {
+  border: none;
+}
+
+.navbar-toggler:focus {
+  box-shadow: none;
+}
